@@ -155,6 +155,7 @@ Repository | Description
 | [nosqlmap](https://github.com/codingo/NoSQLMap)                                         | Performs automated NoSQL injection tests.                                                                |
 | [PayloadsAllTheThings](https://github.com/swisskyrepo/PayloadsAllTheThings/tree/master) | Useful payloads for a variety of attacks such as SQLi, IDOR, XSS, etc.                                   |
 | [sqlmap](https://github.com/sqlmapproject/sqlmap)                                       | Performs automated SQL injection tests.                                                                  |
+| [Darkmoon](https://github.com/ASCIT31/Dark-Moon) | Autonomous AI web pentest platform whose per-technology offensive agents (GraphQL, .NET, Node, PHP, Ruby, WordPress) execute real exploits and deliver proof-based findings. |
 | [w3af](https://w3af.org/)                                                               | Web application attack and audit framework.                                                              |
 | [wappalyzer](https://www.wappalyzer.com/)                                               | Identify what frameworks a website runs.                                                                 |
 | [wpscan](https://github.com/wpscanteam/wpscan)                                          | Automatic WordPress scanner to identify information about a WordPress site and possible vulnerabilities. |
