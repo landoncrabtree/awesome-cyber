@@ -98,6 +98,7 @@ Repository | Description
 [Shodan](https://shodan.io) | Scans for all digital assets.
 [SpiderFoot](https://spiderfoot.net) | Automatic OSINT analysis.
 [TheHarvester](https://github.com/laramies/theHarvester) | Collects names, emails, IPs, and subdomains of a target.
+[Xquik](https://github.com/Xquik-dev/x-twitter-scraper) | Independent X (Twitter) search, follower export, and monitoring API.
 
 ### Reconaissance
 
