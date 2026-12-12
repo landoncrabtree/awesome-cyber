@@ -98,6 +98,7 @@ Repository | Description
 [Shodan](https://shodan.io) | Scans for all digital assets.
 [SpiderFoot](https://spiderfoot.net) | Automatic OSINT analysis.
 [TheHarvester](https://github.com/laramies/theHarvester) | Collects names, emails, IPs, and subdomains of a target.
+[UserSearch](https://usersearch.com/) | Username, email and phone research with integrated premium OSINT data; some username checks need no account, while full access requires an account and premium data is paid.
 
 ### Reconaissance
 
